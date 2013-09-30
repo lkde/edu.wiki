@@ -1,6 +1,4 @@
-Welcome to the git wiki!
-
-Checkout:
+### Checkout
 http://techbase.kde.org/Development/Git/Recipes#Cloning_a_Repository
 
 Deps:
