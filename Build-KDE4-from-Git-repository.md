@@ -10,6 +10,6 @@ Detailed recipe of how to clone any KDE project can be found [here](http://techb
 http://community.kde.org/Frameworks/Building
 
 ### Build procedure
-https://en.opensuse.org/openSUSE:KDE_developers_guide
-http://developer.kde.org/~wstephenson/opensuse-kde/tools/kde4-run-env
-http://developer.kde.org/~wstephenson/opensuse-kde/tools/kde4-build-env
+https://en.opensuse.org/openSUSE:KDE_developers_guide  
+http://developer.kde.org/~wstephenson/opensuse-kde/tools/kde4-run-env  
+http://developer.kde.org/~wstephenson/opensuse-kde/tools/kde4-build-env  
