@@ -13,8 +13,9 @@ with commands git-branch and git-checkout
 In Debian/Ubuntu:  
 1. Setup sources.list(5) to point to latest release
 - for Debian use 'unstable' release  
-- for Ubuntu use 'saucy', f.ex.:
-`sed -ie 's/precise/saucy/g' /etc/apt/sources.list` (use your current release codename instead of _precise_)  
+- for Ubuntu use 'saucy', f.ex.:  
+`sed -ie 's/precise/saucy/g' /etc/apt/sources.list`  
+(use your current release codename instead of _precise_)  
 2. do `apt-get update`
 
 ### 4. Install build dependencies
