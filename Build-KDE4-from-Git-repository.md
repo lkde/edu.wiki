@@ -4,6 +4,8 @@ Clone following projects:
 - [KDE Runtime](https://projects.kde.org/projects/kde/kde-runtime/repository)  
 - [KDE Base Apps](https://projects.kde.org/projects/kde/applications/kde-baseapps/repository)  
 
+Put them into `$HOME/kde4/src`.
+
 Detailed recipe of how to clone any KDE project can be found [here](http://techbase.kde.org/Development/Git/Recipes#Cloning_a_Repository).
 
 ### 2. Switch to latest stable branch
@@ -26,13 +28,31 @@ with command (Debian-way):
 More info can be found [here](http://community.kde.org/Frameworks/Building)
 
 ### 5. Build and install projects
-Please, make sure that you know how to work with CMAKE.
 
-And use scripted way to build KDE:  
+Scripted way to build KDE:
 
-https://en.opensuse.org/openSUSE:KDE_developers_guide  
-http://developer.kde.org/~wstephenson/opensuse-kde/tools/kde4-run-env  
-http://developer.kde.org/~wstephenson/opensuse-kde/tools/kde4-build-env  
+1. Download 2 scripts:  
+    * [kde4-run-env](http://developer.kde.org/~wstephenson/opensuse-kde/tools/kde4-run-env)  
+    * [kde4-build-env](http://developer.kde.org/~wstephenson/opensuse-kde/tools/kde4-build-env)
+2. Edit kde4-run-env:
+    * For Debian-based distro remove everything in `# Identify if this is a x86_64 system by asking rpm`,
+    just replace it with `LIB_SUFFIX=64` if you have 64 bit OS.
+    * set the following variables:  
+`KDE_PREFIX=$HOME/kde4`  
+`KDE_INSTALL_PREFIX=$KDE_PREFIX/opt`  
+`KDE_HOME=$KDE_PREFIX/opt/etc`
 
+3. Edit kde4-build-env, set the following variables:  
+`KDE_DEVEL_PREFIX=$KDE_PREFIX`  
+`export KDE_BUILD=$KDE_DEVEL_PREFIX/build`  
+`export KDE_SRC=$KDE_DEVEL_PREFIX/src`
+
+4. Source kde4-build-env with your favourite _Bourne-compatible_ shell:  
+    `. kde4-build-env`
+
+5. Run `cmakekde` from each source dir of each project.
+
+More info can be found [here](https://en.opensuse.org/openSUSE:KDE_developers_guide).
+
+### 6. More sophisticated way of building KDE
 ... or use more automated way with [kdesrc-build](http://kdesrc-build.kde.org/).
-
