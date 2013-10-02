@@ -7,15 +7,44 @@ Clone following projects:
 Put them into `$HOME/kde4/src`.
 
 F.ex.:  
-
-`mkdir -p ~/kde4/src`  
-`cd ~/kde4/src`  
-`git clone git://anongit.kde.org/kdelibs`
+```
+mkdir -p ~/kde4/src
+cd ~/kde4/src
+git clone git://anongit.kde.org/kdelibs
+```
 
 Detailed recipe of how to clone any KDE project can be found [here](http://techbase.kde.org/Development/Git/Recipes#Cloning_a_Repository).
 
 ### 2. Switch to latest stable branch
-with commands git-branch and git-checkout
+1. Look at the remote branches list:
+```basic
+kdelibs$ git branch -a
+* master
+  remotes/origin/Active/Two
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/KDE/1.1
+  remotes/origin/KDE/2.0
+  remotes/origin/KDE/2.1
+  remotes/origin/KDE/2.2
+  remotes/origin/KDE/3.0
+  remotes/origin/KDE/3.1
+  remotes/origin/KDE/3.2
+  remotes/origin/KDE/3.3
+  remotes/origin/KDE/3.4
+  remotes/origin/KDE/3.5
+  remotes/origin/KDE/4.0
+  remotes/origin/KDE/4.1
+  remotes/origin/KDE/4.10
+  remotes/origin/KDE/4.11
+...
+```
+
+2. Switch to 4.10 branch (since 4.11 have some problems):
+```basic
+kdelibs$ git checkout -b 4.10 remotes/origin/KDE/4.10
+Branch 4.10 set up to track remote branch KDE/4.10 from origin.
+Switched to a new branch '4.10'
+```
 
 ### 3. Ensure you have latest Linux distribution release
 In Debian/Ubuntu:  
