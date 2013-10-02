@@ -6,6 +6,12 @@ Clone following projects:
 
 Put them into `$HOME/kde4/src`.
 
+F.ex.:  
+
+`mkdir -p ~/kde4/src`  
+`cd ~/kde4/src`  
+`git clone git://anongit.kde.org/kdelibs`
+
 Detailed recipe of how to clone any KDE project can be found [here](http://techbase.kde.org/Development/Git/Recipes#Cloning_a_Repository).
 
 ### 2. Switch to latest stable branch
