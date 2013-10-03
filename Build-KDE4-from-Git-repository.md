@@ -1,7 +1,6 @@
 ### 1. Clone repositories
 Clone following projects:  
 - [KDE Libraries](https://projects.kde.org/projects/kde/kdelibs/repository)  
-- [KDE Runtime](https://projects.kde.org/projects/kde/kde-runtime/repository)  
 - [KDE Base Apps](https://projects.kde.org/projects/kde/applications/kde-baseapps/repository)  
 
 Put them into `$HOME/kde4/src`.
@@ -14,6 +13,8 @@ git clone git://anongit.kde.org/kdelibs
 ```
 
 Detailed recipe of how to clone any KDE project can be found [here](http://techbase.kde.org/Development/Git/Recipes#Cloning_a_Repository).
+
+Note: don't compile [KDE Runtime](https://projects.kde.org/projects/kde/kde-runtime/repository) yet, since it have dependencies on more projects.
 
 ### 2. Switch to latest stable branch
 1. Look at the remote branches list:
