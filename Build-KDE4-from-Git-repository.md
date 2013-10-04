@@ -58,6 +58,8 @@ In Debian/Ubuntu:
 
 ### 4. Install build dependencies
 
+Again, ensure, that your OS is configured to the latest distribution release (see above). Because if your distribution shows kdelibs5 version 4.8, then your build dependencies will be installed for 4.8 and building of later version will fail!
+
 with command (Debian-way):  
 `apt-get build-dep kdelibs5`
 
