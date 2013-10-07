@@ -1,6 +1,7 @@
 ### 1. Clone repositories
 Clone following projects:  
-- [KDE Libraries](https://projects.kde.org/projects/kde/kdelibs/repository)  
+- [KDE Libraries](https://projects.kde.org/projects/kde/kdelibs/repository) 
+- [KDE Workspace](https://projects.kde.org/projects/kde/kde-workspace/repository)   
 - [KDE Base Apps](https://projects.kde.org/projects/kde/applications/kde-baseapps/repository)  
 
 Put them into `$HOME/kde4/src`.
