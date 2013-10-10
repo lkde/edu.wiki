@@ -1,3 +1,18 @@
+To find KDE4 processes do the following:
+
+1. Stop KDE4;
+2. Run:
+```
+ps -o pid,start_time,cmd afx > /tmp/ps1.txt
+```
+3. Start KDE4;
+4. Run:
+```
+ps -o pid,start_time,cmd afx > /tmp/ps2.txt
+diff -u /tmp/ps1.txt /tmp/ps2.txt| tee /tmp/ps_kde4.txt
+```
+
+Example list of KDE4 processes:  
 ```
 --- /tmp/ps3.txt        2013-10-03 13:56:59.966075898 +0400
 +++ /tmp/ps4.txt        2013-10-03 13:58:00.494071660 +0400
