@@ -41,11 +41,11 @@ kdelibs$ git branch -a
 ...
 ```
 
-2. Switch to 4.10 branch (since 4.11 have some problems):
+2. Switch to 4.11 branch:
 ```basic
-kdelibs$ git checkout -b 4.10 remotes/origin/KDE/4.10
-Branch 4.10 set up to track remote branch KDE/4.10 from origin.
-Switched to a new branch '4.10'
+kdelibs$ git checkout -b 4.11 remotes/origin/KDE/4.11
+Branch 4.11 set up to track remote branch KDE/4.11 from origin.
+Switched to a new branch '4.11'
 ```
 
 ### 3. Ensure you have latest Linux distribution release
