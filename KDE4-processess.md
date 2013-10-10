@@ -22,7 +22,6 @@ Example list of KDE4 processes:
   3508 ?        Ss     0:00 /usr/sbin/cupsd -f
   3534 ?        Rl     0:23 kdeinit4: konsole [kdeinit]                    
   3536 pts/1    Ss     0:00  \_ /bin/bash
-  3995 pts/1    S+     0:00  |   \_ ssh alexkarnaukhov@192.168.20.10
   5539 pts/2    Ss+    0:00  \_ /bin/bash
 + 7692 pts/2    S+     0:00  |   \_ /bin/sh /usr/bin/startx /usr/bin/startkde -- /usr/bin/Xnest :15
 + 7711 pts/2    S+     0:00  |   |   \_ xinit /usr/bin/startkde -- /usr/bin/Xnest :15 -auth /home/test/.serverauth.7692 -nolisten tcp
@@ -31,8 +30,6 @@ Example list of KDE4 processes:
 + 7798 ?        S      0:00  |   |           \_ kwrapper4 ksmserver
 + 7693 pts/2    S+     0:00  |   \_ tee /home/test/.xsession-errors
   7458 pts/4    Ss     0:00  \_ /bin/bash
-  3568 pts/1    S      0:00 ssh -x -a -oClearAllForwardings=yes -2 alexkarnaukhov@192.168.20.10 -s sftp
-  3569 ?        Ssl    0:00 sshfs alexkarnaukhov@192.168.20.10:/var/www/testvideo /home/test/testvideo
   3669 ?        Sl     0:00 /usr/lib/gvfs/gvfsd
   3673 ?        Sl     0:00 /usr/lib/gvfs//gvfsd-fuse -f /run/user/1001/gvfs
   3896 ?        S      0:00 /usr/bin/kwalletmanager --kwalletd
