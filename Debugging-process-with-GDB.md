@@ -2,5 +2,6 @@
 
 2. Get acknowledged to its contents, especially in '# breakpoint macros'.
 
-Use 'help' command in GDB to get quick description.
+3. See gdb quick start page http://web.eecs.umich.edu/~sugih/pointers/gdbQS.html
 
+Use 'help' command in GDB to get quick description.
