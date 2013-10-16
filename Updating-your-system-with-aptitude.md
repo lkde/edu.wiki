@@ -1,0 +1,1 @@
+First, make your sources.list to [point to latest distro](https://github.com/lkde/git/wiki/Building-KDE4-from-Git-repository#3-ensure-you-have-latest-linux-distribution-release).
