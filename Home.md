@@ -1,3 +1,3 @@
-* **[About](http://lkde.github.io/)**  
-* **[Info](https://github.com/lkde/git/wiki/_pages)**  
-* **[Join](https://github.com/lkde/lkde.github.io/issues/new?assignee=midenok&title=New+member&body=Please,+enroll+me+as+developer!)**  
+### ::: **[About](http://lkde.github.io/)** ::: **[Info](https://github.com/lkde/git/wiki/_pages)** ::: **[Join](https://github.com/lkde/lkde.github.io/issues/new?assignee=midenok&title=New+member&body=Please,+enroll+me+as+developer!)** :::
+
+![Tired of toys?](http://lkde.github.io/poster/tired_of_toys.jpg).
