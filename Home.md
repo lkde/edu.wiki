@@ -2,4 +2,4 @@
 
 ![Tired of toys?](http://lkde.github.io/poster/tired_of_toys.jpg).
 
-![Do real business!](http://lkde.github.io/poster/do_real_business.jpg).
+![Do real business](http://lkde.github.io/poster/do_real_business.jpg).
