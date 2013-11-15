@@ -60,10 +60,9 @@ In Debian/Ubuntu:
 _Note: when you will proceed to next step, you may stumble upon software upgrade process which will be consequence of your old installation. It may require some broken dependencies resolution which is best conducted with `aptitude` (in Debian-based distros)._
 
 ### 4. Install build dependencies
+_Again, ensure, that your OS is configured to the latest distribution release (see above). Because if your distribution shows kdelibs5 version 4.8, then your build dependencies will be installed for 4.8 and building of later version will fail!_
 
-Again, ensure, that your OS is configured to the latest distribution release (see above). Because if your distribution shows kdelibs5 version 4.8, then your build dependencies will be installed for 4.8 and building of later version will fail!
-
-with command (Debian-way):  
+Use command (Debian-way):  
 `apt-get build-dep kdelibs5`
 
 More info can be found [here](http://community.kde.org/Frameworks/Building)
