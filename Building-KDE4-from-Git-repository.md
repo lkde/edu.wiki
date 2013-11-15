@@ -17,7 +17,7 @@ Detailed recipe of how to clone any KDE project can be found [here](http://techb
 
 Note: don't compile [KDE Runtime](https://projects.kde.org/projects/kde/kde-runtime/repository) yet, since it have dependencies on more projects.
 
-### 2. Switch to latest stable branch
+### 2. Switch each KDE4 repo to latest stable branch
 1. Look at the remote branches list:
 ```basic
 kdelibs$ git branch -a
