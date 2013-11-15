@@ -49,12 +49,12 @@ Switched to a new branch '4.11'
 ```
 
 ### 3. Ensure you have latest Linux distribution release
-In Debian/Ubuntu:  
+In Debian/Ubuntu:
+
 1. Setup sources.list(5) to point to latest release
-- for Debian use 'unstable' release  
-- for Ubuntu use 'saucy', f.ex.:  
-`sed -ie 's/precise/saucy/g' /etc/apt/sources.list`  
-(use your current release codename instead of _precise_)
+  - for Debian use 'unstable' release  
+  - for Ubuntu use 'saucy', f.ex.  
+  `sed -ie 's/precise/saucy/g' /etc/apt/sources` (use your current release codename instead of _precise_)
 
 2. do `apt-get update`  
 _Note: when you will proceed to next step, you may stumble upon software upgrade process which will be consequence of your old installation. It may require some broken dependencies resolution which is best conducted with `aptitude` (in Debian-based distros)._
