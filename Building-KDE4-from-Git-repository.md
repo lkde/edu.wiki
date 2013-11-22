@@ -63,6 +63,10 @@ _Note: when you will proceed to next step, you may stumble upon software upgrade
 _Again, ensure, that your OS is configured to the latest distribution release (see above). Because if your distribution shows kdelibs5 version 4.8, then your build dependencies will be installed for 4.8 and building of later version will fail!_
 
 Use command (Debian-way):  
+`apt-get build-dep kde4libs`
+
+or
+
 `apt-get build-dep kdelibs5`
 
 More info can be found [here](http://community.kde.org/Frameworks/Building)
