@@ -9,3 +9,8 @@ Related: [Bug fix](https://bugs.kde.org/show_bug.cgi?id=262089); [Stackoverflow]
 kdebugdialog --fullmode
 ```
 Type 'gdb' in Search. Select `kdevelop (gdb debugger)`. Tune error levels to your needs.
+
+##### End KDE4 app (plasma-desktop)
+```
+kquitapp plasma-desktop
+```
