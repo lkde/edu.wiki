@@ -14,3 +14,11 @@ Type 'gdb' in Search. Select `kdevelop (gdb debugger)`. Tune error levels to you
 ```
 kquitapp plasma-desktop
 ```
+
+##### Difference between KDEHOME and KDEDIRS
+```
+$ KDEHOME=~/src/kde/kdevelop/4.6/opt kde4-config --path lib
+/home/midenok/src/kde/kdevelop/4.6/opt/lib/:/usr/lib/
+$ KDEDIRS=~/src/kde/kdevelop/4.6/opt kde4-config --path lib
+/home/midenok/.kde/lib/:/home/midenok/src/kde/kdevelop/4.6/opt/lib/:/usr/lib/
+```
