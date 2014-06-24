@@ -9,3 +9,5 @@
     ```
     wget -O - --no-check-certificate -q https://raw.githubusercontent.com/lkde/edu/master/scripts/kdevelop/prepare | bash
     ```
+
+    This will create 2 trees `stable` and `trunk` under `$HOME/src/kde/kdevelop` which are ready to build.
