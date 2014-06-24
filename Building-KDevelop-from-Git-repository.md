@@ -1,7 +1,4 @@
 1. checkout linked-install
 ```
-lidir=~/src/github/ln-install
-mkdir -p "$lidir" ~/bin
-git clone git@github.com:midenok/ln-install.git "$lidir"
-ln -s "$lidir/cmake-ln" ~/bin/cmake-ln
+wget -O - --no-check-certificate -q https://raw.githubusercontent.com/lkde/edu/master/scripts/install-li | bash
 ```
