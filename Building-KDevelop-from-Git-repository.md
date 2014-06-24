@@ -5,9 +5,39 @@
 
     `cmake-ln` will make `make install` create symlinks instead of normal copy. This is very useful for fast development, since it eliminates _install_ step each time you compile and run.
 
-1. ##### clone KDevelop repos and prepare for build:
+2. ##### clone KDevelop repos and prepare for build:
     ```
     wget -O - --no-check-certificate -q https://raw.githubusercontent.com/lkde/edu/master/scripts/kdevelop/prepare | bash
     ```
 
     This will create 2 trees `stable` and `trunk` under `$HOME/src/kde/kdevelop` which are ready to build.
+
+3. ##### install build dependencies from your distribution:
+    Debian-based distro users can do:
+    ```
+    sudo aptitude build-dep kdevelop
+    ```
+    But before, make sure that your distro is configured to latest repo!
+
+4. ##### build stable/kdevplatform:
+    ```
+    cd ~/src/kde/kdevelop/stable/kdevplatform.build
+    ./cmake.sh ../kdevplatform
+    ```
+    Read error messages (skip warnings, don't pay attention to them) and install missing packages, redo `./cmake.sh` until there are no error messages. After that:
+    ```
+    make install
+    ```
+    Ensure, that build is finished at 100% without errors and check `~/src/kde/kdevelop/stable/opt/`: it should contain some correct symlinks in `lib`.
+
+5. ##### build stable/kdevelop:
+    Repeat [step 4.](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository/_edit#build-stablekdevplatform) for *kdevelop*. Now you can run stable kdevelop with the following command:
+    ```
+    ~/src/kde/kdevelop/kdevelop.sh stable
+    ```
+
+6. ##### build development version of kdevelop:
+    Repeat steps [4.](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository/_edit#build-stablekdevplatform) and [5.] for *kdevelop*. Now you can run stable kdevelop with the following command:
+    ```
+    ~/src/kde/kdevelop/kdevelop.sh stable
+    ```
