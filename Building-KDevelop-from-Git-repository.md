@@ -34,13 +34,13 @@
     Ensure, that build is finished at 100% without errors and check `~/src/kde/kdevelop/stable/opt/`: it should contain some correct symlinks in `lib`.
 
 5. ##### build stable/kdevelop:
-    Repeat [step 4.](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository/_edit#build-stablekdevplatform) for *kdevelop*. Now you can run stable kdevelop with the following command:
+    Repeat [step 5.](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository/_edit#build-stablekdevplatform) for *kdevelop*. Now you can run stable kdevelop with the following command:
     ```
     ~/src/kde/kdevelop/kdevelop.sh stable
     ```
 
 6. ##### build development version of kdevelop:
-    Repeat steps [4.](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository/_edit#build-stablekdevplatform) and [5.](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository#build-stablekdevelop) for *trunk* subtree. Now you can run unstable kdevelop with the following command:
+    Repeat steps [5.](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository/_edit#build-stablekdevplatform) and [6.](https://github.com/lkde/edu/wiki/Building-KDevelop-from-Git-repository#build-stablekdevelop) for *trunk* subtree. Now you can run unstable kdevelop with the following command:
     ```
     ~/src/kde/kdevelop/kdevelop.sh trunk
     ```
