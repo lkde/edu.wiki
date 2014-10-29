@@ -1,3 +1,5 @@
+0. ##### [setup Git to work with SSH](https://github.com/learn-it/git/issues/1)
+
 1. ##### install cmake-ln:
     ```
     wget -O - --no-check-certificate -q https://raw.githubusercontent.com/lkde/edu/master/scripts/install-li | bash
