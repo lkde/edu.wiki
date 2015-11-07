@@ -17,7 +17,7 @@
 3. ##### install build dependencies from your distribution:
     Debian-based distro users can do:
     ```
-    sudo aptitude build-dep kdevelop
+    sudo aptitude build-dep kdevplatform kdevelop
     ```
     But before, make sure that your distro is configured to latest repo!
 
