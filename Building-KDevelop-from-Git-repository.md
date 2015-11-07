@@ -44,3 +44,7 @@
     ```
     ~/src/kde/kdevelop/kdevelop.sh trunk
     ```
+
+    Additional packages development version may require:
+    * extra-cmake-modules-git
+    * Anything else from [official compile guide](https://techbase.kde.org/Projects/KDevelop4/HowToCompile)
