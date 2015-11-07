@@ -46,5 +46,5 @@
     ```
 
     Additional packages development version may require:
-    * extra-cmake-modules-git
+    * extra-cmake-modules-git qt5-default qtscript5-dev libqt5webkit5-dev libkf5archive-dev libkf5config-dev  libkf5guiaddons-dev libkf5widgetsaddons-dev libkf5iconthemes-dev libkf5itemmodels-dev libkf5jobwidgets-dev libkf5kcmutils-dev libkf5newstuff-dev libkf5notifications-dev libkf5notifyconfig-dev libkf5parts-dev libkf5texteditor-dev libkf5threadweaver-dev libkf5declarative-dev
     * Anything else from [official compile guide](https://techbase.kde.org/Projects/KDevelop4/HowToCompile)
