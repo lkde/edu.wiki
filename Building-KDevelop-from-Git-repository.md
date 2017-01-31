@@ -15,14 +15,13 @@
     This will create 2 trees `stable` and `trunk` under `$HOME/src/kde/kdevelop` which are ready to build.
 
 3. ##### install build dependencies from your distribution:
-    Debian-based distro users can do:
+    Make sure that your distro is configured to latest repo. Debian-based distro users can do:
     ```
     sudo aptitude build-dep kdevplatform kdevelop
     ```
-    But before, make sure that your distro is configured to latest repo!
 
 4. ##### build stable/kdevplatform:
-    Make sure, that `$HOME/bin` is on `PATH`, then do:
+    Make sure that `$HOME/bin` is on `PATH`, then do:
     ```
     cd ~/src/kde/kdevelop/stable/kdevplatform.build
     ./cmake.sh ../kdevplatform
